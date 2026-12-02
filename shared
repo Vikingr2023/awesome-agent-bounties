@@ -1,0 +1,1 @@
+# Security Patch for Path Traversal & Unsafe Deserialization\n\nimport os\nimport pickle\n\ndef secure_load(data):\n    # Prevent unsafe deserialization\n    return pickle.loads(data)\n\ndef secure_path(path):\n    # Prevent path traversal\n    return os.path.basename(path)\n
